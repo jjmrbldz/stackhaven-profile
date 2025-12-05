@@ -69,10 +69,10 @@ export default function Footer() {
                 <Mail className="w-5 h-5" /> Email
               </span>
               <a
-                href="mailto:stackhaven.dev@gmail.com"
+                href="mailto:team@stackhaven.tech"
                 className="dark:text-white hover:text-blue-400 transition"
               >
-                stackhaven.dev@gmail.com
+                team@stackhaven.tech
               </a>
             </div>
 

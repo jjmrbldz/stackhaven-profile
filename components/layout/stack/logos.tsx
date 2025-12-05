@@ -1,6 +1,7 @@
 import LogoMarquee from "./logo-marquee";
 import NextJs from "@/public/images/stack/next-js.webp";
 import ReactJs from "@/public/images/stack/reactjs.png";
+import ExpoGo from "@/public/images/stack/light-expo.svg";
 import Js from "@/public/images/stack/javascript.webp";
 import Ts from "@/public/images/stack/ts.png";
 import Adobe from "@/public/images/stack/adobe.png";
@@ -13,6 +14,7 @@ import Php from "@/public/images/stack/php.png";
 import Jquery from "@/public/images/stack/jquery.webp";
 import Css from "@/public/images/stack/css.png";
 import Wordpress from "@/public/images/stack/wordpress.png";
+import Drizzle from "@/public/images/stack/drizzle-orm.webp";
 
 import Html5 from "@/public/images/stack/html5.png";
 import Mysql from "@/public/images/stack/mysql.png";
@@ -22,11 +24,14 @@ import NestJs from "@/public/images/stack/nestjs.png";
 import VueJs from "@/public/images/stack/vuejs.png";
 import Webpack from "@/public/images/stack/webpack.png";
 import Vite from "@/public/images/stack/vite.png";
+import Fastify from "@/public/images/stack/fastify.png";
 
 export default function Logos() {
   const logos = [
-    { src: NextJs, alt: "NextJs" },
-    { src: ReactJs, alt: "ReactJs" },
+    { src: ReactJs, alt: "React Native" },
+    { src: ExpoGo, alt: "Expo Go" },
+    { src: NextJs, alt: "NextJS" },
+    { src: ReactJs, alt: "ReactJS" },
     { src: Js, alt: "Javascript" },
     { src: Ts, alt: "Typescript" },
     { src: Adobe, alt: "Adobe" },
@@ -37,17 +42,19 @@ export default function Logos() {
     { src: Premiere, alt: "Adobe Premiere" },
     { src: Ae, alt: "Adobe After Effects" },
     { src: Php, alt: "PHP" },
-    { src: Jquery, alt: "JQuery" },
-    { src: Css, alt: "CSS 3" },
-    { src: Wordpress, alt: "Wordpress" },
+    { src: Jquery, alt: "jQuery" },
+    { src: Css, alt: "CSS3" },
+    { src: Wordpress, alt: "WordPress" },
+    { src: Drizzle, alt: "Drizzle ORM" },
   ];
   const logos3 = [
-    { src: Html5, alt: "HTML 5" },
-    { src: Mysql, alt: "Mysql" },
+    { src: Html5, alt: "HTML5" },
+    { src: Mysql, alt: "MySQL" },
     { src: Laravel, alt: "Laravel" },
-    { src: Express, alt: "Express Js" },
-    { src: NestJs, alt: "Nest Js" },
-    { src: VueJs, alt: "Vue Js" },
+    { src: Fastify, alt: "Fastify" },
+    { src: Express, alt: "ExpressJS" },
+    { src: NestJs, alt: "NestJS" },
+    { src: VueJs, alt: "VueJS" },
     { src: Webpack, alt: "Webpack" },
     { src: Vite, alt: "Vite" },
   ];

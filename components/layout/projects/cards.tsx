@@ -12,6 +12,7 @@ import Image from "next/image";
 import Nepro from "@/public/images/projects/jejo/nepro.png";
 import SplenDoor from "@/public/images/projects/jejo/splendor.png";
 import GWallet from "@/public/images/projects/jejo/g-wallet.png";
+import RushWallet from "@/public/images/projects/jejo/rushwallet.webp";
 import VicSports from "@/public/images/projects/jejo/vicsports.png";
 import Minigame from "@/public/images/projects/jejo/minigame.png";
 
@@ -42,20 +43,31 @@ export default function Cards({ category }: Props) {
 
   const projects = [
     {
+      title: "SplenDoor Care",
+      desc: "Experience compassionate care tailored to your loved one’s needs. Welcome to SplenDoor In Home Care, LLC, where dignity and comfort meet.",
+      link: "https://www.splendoorcare.com/",
+      image: SplenDoor,
+      author: "Jejo Baldoza",
+      category: "development",
+      type: "iOS/Android, Web",
+    },
+    {
       title: "Nipro Philippines",
       desc: "A Japanese multinational delivering innovative, high-quality healthcare and welfare solutions",
       link: "https://nipro.com.ph/",
       image: Nepro,
       author: "Jejo Baldoza",
-      category: "design",
-    },
-    {
-      title: "SplenDoor",
-      desc: "Polish producer of steel doors, PVC windows, and aluminum joinery under SplenDoor and InvesDoor.",
-      link: "https://www.splendoor.com/",
-      image: SplenDoor,
-      author: "Jejo Baldoza",
       category: "development",
+      type: "Web",
+    },    
+    {
+      title: "Rush Wallet",
+      desc: "Cryptocurrency Wallet Website (South Korea) for Dragon Fly Chain",
+      link: "https://www.behance.net/gallery/105151315/UIUX-Design",
+      image: RushWallet,
+      author: "Jejo Baldoza",
+      category: "Design",
+      type: "iOS/Android, Web",
     },
     {
       title: "G-Wallet",
@@ -64,6 +76,7 @@ export default function Cards({ category }: Props) {
       image: GWallet,
       author: "Jejo Baldoza",
       category: "Design",
+      type: "Web",
     },
     {
       title: "VicSports",
@@ -72,6 +85,7 @@ export default function Cards({ category }: Props) {
       image: VicSports,
       author: "Jejo Baldoza",
       category: "Design",
+      type: "Web",
     },
     {
       title: "Minigame",
@@ -80,6 +94,7 @@ export default function Cards({ category }: Props) {
       image: Minigame,
       author: "Jejo Baldoza",
       category: "Design",
+      type: "Web",
     },
     {
       title: "Inventory Management API",
@@ -88,6 +103,7 @@ export default function Cards({ category }: Props) {
       image: Inventory,
       author: "Julius Ablis",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Live Stream Comment System",
@@ -96,6 +112,7 @@ export default function Cards({ category }: Props) {
       image: LiveStreaming,
       author: "Julius Ablis",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Sports Betting API Aggregator",
@@ -104,6 +121,7 @@ export default function Cards({ category }: Props) {
       image: SportsBetting,
       author: "Julius Ablis",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Realtime Baccarat Game Engine",
@@ -112,6 +130,7 @@ export default function Cards({ category }: Props) {
       image: Baccarat,
       author: "Julius Ablis",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Realtime Baccarat Game Engine",
@@ -120,6 +139,7 @@ export default function Cards({ category }: Props) {
       image: Baccarat,
       author: "Julius Ablis",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Silicon Verified",
@@ -128,6 +148,7 @@ export default function Cards({ category }: Props) {
       image: Silver,
       author: "Ivan Hendrick Navarro",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Suntanning",
@@ -136,6 +157,7 @@ export default function Cards({ category }: Props) {
       image: SunTanning,
       author: "Ivan Hendrick Navarro",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Zealestate",
@@ -144,6 +166,7 @@ export default function Cards({ category }: Props) {
       image: Zealestate,
       author: "Ivan Hendrick Navarro",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Univonna",
@@ -152,6 +175,7 @@ export default function Cards({ category }: Props) {
       image: Univonna,
       author: "Ivan Hendrick Navarro",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Million",
@@ -160,6 +184,7 @@ export default function Cards({ category }: Props) {
       image: Million,
       author: "Ivan Hendrick Navarro",
       category: "Development",
+      type: "Web",
     },
     {
       title: "Hilton Casino",
@@ -168,6 +193,7 @@ export default function Cards({ category }: Props) {
       image: HiltonCasino,
       author: "Willam Elcano II",
       category: "Development",
+      type: "Web",
     },
     {
       title: "NRG Casino",
@@ -176,6 +202,7 @@ export default function Cards({ category }: Props) {
       image: Nrg,
       author: "Willam Elcano II",
       category: "Development",
+      type: "Web",
     },
     {
       title: "LawSys",
@@ -184,6 +211,7 @@ export default function Cards({ category }: Props) {
       image: Lawsys,
       author: "Willam Elcano II",
       category: "Development",
+      type: "Web",
     },
     {
       title: "OMG Landing Page",
@@ -192,6 +220,7 @@ export default function Cards({ category }: Props) {
       image: Omg,
       author: "Willam Elcano II",
       category: "Development",
+      type: "Web",
     },
   ];
 
@@ -242,7 +271,7 @@ export default function Cards({ category }: Props) {
               <div className="flex items-center gap-2">
                 <span className="text-white capitalize">{item.category}</span>
                 <span className="text-muted">|</span>
-                <span>{item.author}</span>
+                <span>{item.type}</span>
               </div>
             </CardFooter>
           </Card>

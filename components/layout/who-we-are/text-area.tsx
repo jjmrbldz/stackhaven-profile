@@ -27,7 +27,7 @@ export default function TextArea() {
         </span>{" "}
         who believe that technology should feel{" "}
         <span className="font-semibold">simple, intuitive, and human</span>.
-        We’re still early in our journey, but our goal is clear: to build{" "}
+        Our goal is clear: to build{" "}
         <span className="font-semibold bg-linear-to-r from-sky-400 to-sky-500 bg-clip-text text-transparent">
           meaningful products
         </span>{" "}

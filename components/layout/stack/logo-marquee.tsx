@@ -55,7 +55,7 @@ export default function LogoMarquee({
         ...logos,
         ...logos,
       ].map((logo, idx) => (
-        <div className="flex items-center group justify-between min-w-[230px] rounded-lg dark:bg-neutral-900/30 backdrop-blur-xs p-4  border darker:border/50">
+        <div key={idx} className="flex items-center group justify-between min-w-[230px] rounded-lg dark:bg-neutral-900/30 backdrop-blur-xs p-4  border darker:border/50">
           <span className="whitespace-nowrap text-sm group-hover:text-white transition-all dark:text-white/80">
             {logo.alt}
           </span>

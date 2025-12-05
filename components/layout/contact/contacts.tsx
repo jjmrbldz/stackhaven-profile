@@ -2,14 +2,15 @@ import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import Bg from "./bg";
 import { Mail, Send } from "lucide-react";
+import React from "react";
 
 const contactItems = [
   {
     icon: Mail,
     title: "Email",
     desc: "For project inquiries, collaborations, and detailed discussions.",
-    link: "mailto:stackhaven.dev@gmail.com",
-    label: "stackhaven.dev@gmail.com",
+    link: "mailto:team@stackhaven.tech",
+    label: "team@stackhaven.tech",
   },
   {
     icon: Send,
@@ -25,7 +26,7 @@ export default function Contacts() {
     <div className="flex flex-col w-full lg:flex-row items-center justify-center gap-10 text-center py-0 lg:py-10 relative lg:mt-16">
       <Bg />
       {contactItems.map((item, i) => (
-        <>
+        <React.Fragment key={item.title}>
           <div
             key={item.title}
             className="max-w-[300px] space-y-3 flex flex-col items-center"
@@ -51,7 +52,7 @@ export default function Contacts() {
               className="h-[180px] bg-amber-100"
             />
           )}
-        </>
+        </React.Fragment>
       ))}
     </div>
   );

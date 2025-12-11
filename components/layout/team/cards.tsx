@@ -16,7 +16,7 @@ export default function Cards() {
       bio: "Ivan is an architect in the making — the engineer who ensures systems are correct, fast, scalable, and structurally sound. His enterprise-level mindset brings order, long-term stability, and strategic direction to any team.",
       avatar: "/images/team/ivan.jpg",
       socials: {
-        linkedin: "https://www.linkedin.com/in/ivanhendrick",
+        linkedin: "https://www.linkedin.com/in/ivan-hendrick-n-801869163/",
         github: "https://github.com/ivanhendrick",
       },
     },

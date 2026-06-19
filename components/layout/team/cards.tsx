@@ -51,6 +51,17 @@ export default function Cards() {
         github: "https://github.com/willionacle",
       },
     },
+    {
+      name: "Erika Moya",
+      role: "Multimedia Designer • Social Media Manager",
+      bio: "Erika creates engaging visual content that helps brands stand out. She transforms client requests into effective designs while managing social media presence with creativity and attention to detail.",
+      avatar: "/images/team/erika.jpg",
+      socials: {
+        linkedin:
+          "https://www.linkedin.com/in/erika-joy-moya-85b828180",
+        behance: "https://www.behance.net/moyaerikaj5eba",
+      },
+    },
   ];
 
   const openLink = (link: string) => {
@@ -118,17 +129,21 @@ export default function Cards() {
                       }`}
                     />
                   </Button>
-                  <Button
-                    size="icon"
-                    variant="ghost"
-                    onClick={() => openLink(item.socials["github"])}
-                  >
-                    <Github
-                      className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white w-4 ${
-                        isActive ? "text-neutral-600! dark:text-white!" : ""
-                      }`}
-                    />
-                  </Button>
+                  {item.socials["github"] && (
+                    <Button
+                      size="icon"
+                      variant="ghost"
+                      onClick={() =>
+                        openLink(item.socials["github"] as string)
+                      }
+                    >
+                      <Github
+                        className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white w-4 ${
+                          isActive ? "text-neutral-600! dark:text-white!" : ""
+                        }`}
+                      />
+                    </Button>
+                  )}
                   {item.socials["behance"] && (
                     <Button
                       size="icon"

@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import GlowingTracer from "@/components/glow-tracer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import { Github, Linkedin } from "lucide-react";
+import { Github, Globe, Linkedin } from "lucide-react";
 import { IconBrandBehance } from "@tabler/icons-react";
 
 export default function Cards() {
@@ -22,13 +22,14 @@ export default function Cards() {
     },
     {
       name: "Jejomar Baldoza",
-      role: "Fullstack & Mobile Engineer • UI/UX • Systems Generalist",
-      bio: "A rare all-terrain engineer who understands every layer of the stack — frontend, backend, mobile, database, UI/UX, and infrastructure. Willie acts as the glue of the team, enabling rapid execution, technical clarity, and founder-level problem solving.",
+      role: "Full-Stack AI Engineer • Mobile • UI/UX",
+      bio: "A rare all-terrain engineer who understands every layer of the stack — frontend, backend, mobile, database, UI/UX, and infrastructure. Jejo acts as the glue of the team, enabling rapid execution, technical clarity, and founder-level problem solving.",
       avatar: "/images/team/jejo.jpg",
       socials: {
         linkedin: "https://www.linkedin.com/in/jjmrbldz",
         github: "https://github.com/jjmrbldz",
-        behance: "https://www.linkedin.com/in/jjmrbldz",
+        behance: "https://www.behance.net/jjmrbldz",
+        website: "https://jejo.stackhaven.tech/",
       },
     },
     {
@@ -64,10 +65,6 @@ export default function Cards() {
     },
   ];
 
-  const openLink = (link: string) => {
-    window.open(link, "_blank");
-  };
-
   const toggleCard = (idx: number) => {
     setActiveCard(activeCard === idx ? null : idx);
   };
@@ -93,7 +90,7 @@ export default function Cards() {
           >
             <GlowingTracer />
             <CardContent className="p-0">
-              <img src={item.avatar} className="w-full" />
+              <img src={item.avatar} alt={item.name} className="w-full" />
             </CardContent>
             <CardFooter
               className={`absolute bottom-0 w-full flex h-[170px] lg:h-[150px] p-4 duration-600 justify-between lg:backdrop-blur-sm flex-col items-start z-10 group-hover:p-7 group-hover:h-full group-hover:bg-linear-to-b from-white to-white/50 dark:from-neutral-800/90 dark:to-neutral-950/90 ${
@@ -118,45 +115,71 @@ export default function Cards() {
                   {item.role}
                 </p>
                 <div className="flex flex-nowrap gap-0 text-xs">
-                  <Button
-                    size="icon"
-                    variant="ghost"
-                    onClick={() => openLink(item.socials["linkedin"])}
-                  >
+                  <Button size="icon" variant="ghost" asChild>
+                    <a
+                      href={item.socials["linkedin"]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${item.name} on LinkedIn`}
+                      onClick={(e) => e.stopPropagation()}
+                    >
                     <Linkedin
                       className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white w-4 ${
                         isActive ? "text-neutral-600! dark:text-white!" : ""
                       }`}
                     />
+                    </a>
                   </Button>
                   {item.socials["github"] && (
-                    <Button
-                      size="icon"
-                      variant="ghost"
-                      onClick={() =>
-                        openLink(item.socials["github"] as string)
-                      }
-                    >
+                    <Button size="icon" variant="ghost" asChild>
+                      <a
+                        href={item.socials["github"] as string}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${item.name} on GitHub`}
+                        onClick={(e) => e.stopPropagation()}
+                      >
                       <Github
                         className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white w-4 ${
                           isActive ? "text-neutral-600! dark:text-white!" : ""
                         }`}
                       />
+                      </a>
                     </Button>
                   )}
                   {item.socials["behance"] && (
-                    <Button
-                      size="icon"
-                      variant="ghost"
-                      onClick={() =>
-                        openLink(item.socials["behance"] as string)
-                      }
-                    >
+                    <Button size="icon" variant="ghost" asChild>
+                      <a
+                        href={item.socials["behance"] as string}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${item.name} on Behance`}
+                        onClick={(e) => e.stopPropagation()}
+                      >
                       <IconBrandBehance
                         className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white text-lg ${
                           isActive ? "text-neutral-600! dark:text-white!" : ""
                         }`}
                       />
+                      </a>
+                    </Button>
+                  )}
+                  {item.socials["website"] && (
+                    <Button size="icon" variant="ghost" asChild>
+                      <a
+                        href={item.socials["website"] as string}
+                        target="_blank"
+                        rel="noopener"
+                        title={`${item.name}, portfolio`}
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        <Globe
+                          className={`text-white group-hover:text-neutral-600 dark:group-hover:text-white w-4 ${
+                            isActive ? "text-neutral-600! dark:text-white!" : ""
+                          }`}
+                        />
+                        <span className="sr-only">{item.name} portfolio</span>
+                      </a>
                     </Button>
                   )}
                 </div>

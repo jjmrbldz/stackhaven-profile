@@ -28,7 +28,6 @@ export default function Cards() {
       socials: {
         linkedin: "https://www.linkedin.com/in/jjmrbldz",
         github: "https://github.com/jjmrbldz",
-        behance: "https://www.behance.net/jjmrbldz",
         website: "https://jejo.stackhaven.tech/",
       },
     },

@@ -11,6 +11,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.stackhaven.tech"),
+  alternates: { canonical: "/" },
   title: "StackHaven Tech",
   description:
     "StackHaven Tech builds secure, scalable, and high-performance web and mobile applications for startups and enterprises worldwide.",
